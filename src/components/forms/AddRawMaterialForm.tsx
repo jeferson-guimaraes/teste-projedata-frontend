@@ -21,7 +21,7 @@ export default function AddRawMaterialForm({
         className="border p-2 rounded w-full"
         onChange={(e) => setRawMaterialId(Number(e.target.value))}
       >
-        <option value="">Selecione</option>
+        <option value="">Select</option>
         {rawMaterials.map((materials) => (
           <option key={materials.id} value={materials.id}>
             {materials.name}

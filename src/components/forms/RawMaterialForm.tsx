@@ -44,7 +44,7 @@ export function RawMaterialForm() {
 
 	return (
 		<div className="max-w-xl mx-auto p-6">
-			<h1 className="text-2xl font-bold mb-6">Cadastrar Materia Prima</h1>
+			<h1 className="text-2xl font-bold mb-6">Register Raw Material</h1>
 			<form onSubmit={handleSubmit} className="space-y-6">
 				<div>
 					<label htmlFor="name" className="block text-sm font-medium text-gray-700">Name</label>
@@ -59,7 +59,7 @@ export function RawMaterialForm() {
 					/>
 				</div>
 				<div>
-					<label htmlFor="stock" className="block text-sm font-medium text-gray-700">Quantidade em Estoque</label>
+					<label htmlFor="stock" className="block text-sm font-medium text-gray-700">Quantity in Stock</label>
 					<input
 						placeholder="1"
 						type="number"
@@ -75,7 +75,7 @@ export function RawMaterialForm() {
 						type="submit"
 						className="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
 					>
-						Cadastrar
+						Register
 					</button>
 					{message && (
 						<div className={`mt-5 px-3 py-2 ${typeMessage === "success" ? "bg-green-500/70 text-green-700" : "bg-red-500 text-red-700"} rounded`}>

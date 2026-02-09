@@ -16,7 +16,7 @@ export async function api<T>(
 
   if (!response.ok) {
     const error = await response.json() as ApiErrorDTO;
-    throw new Error(error.message ?? 'Erro inesperado');
+    throw new Error(error.message ?? 'Unexpected error');
   }
 
   return response.json() as Promise<T>;

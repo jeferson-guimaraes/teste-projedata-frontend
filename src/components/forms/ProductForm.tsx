@@ -22,7 +22,7 @@ export default function ProductForm() {
 
       setProduct(createdProduct);
       cleanForm();
-      setMessage("Produto criado com sucesso!");
+      setMessage("Product created successfully!");
       setTypeMessage("success");
       hiddenMessage();
     } catch (error: any) {
@@ -60,13 +60,13 @@ export default function ProductForm() {
 
   return (
     <div className="max-w-xl mx-auto p-6">
-      <h1 className="text-2xl font-bold mb-6">Cadastrar Produto</h1>
+      <h1 className="text-2xl font-bold mb-6">Register Product</h1>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-gray-700">Nome</label>
+          <label htmlFor="name" className="block text-sm font-medium text-gray-700">Name</label>
           <input
-            placeholder="Nome"
+            placeholder="Name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             className="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
@@ -75,9 +75,9 @@ export default function ProductForm() {
         </div>
 
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-gray-700">Preço</label>
+          <label htmlFor="price" className="block text-sm font-medium text-gray-700">Price</label>
           <input
-            placeholder="Preço"
+            placeholder="Price"
             type="number"
             value={price}
             onChange={(e) => setPrice(e.target.value)}
@@ -87,7 +87,7 @@ export default function ProductForm() {
         </div>
 
         <button className="w-full bg-indigo-600 text-white py-2 rounded">
-          Cadastrar produto
+          Register Product
         </button>
       </form>
 
@@ -100,7 +100,7 @@ export default function ProductForm() {
       {product && (
         <div className="mt-8 border-t border-gray-300 pt-6">
           <h2 className="text-lg font-semibold mb-4">
-            Vincular matérias-primas
+            Link Raw Materials
           </h2>
 
           <AddRawMaterialForm onAdd={handleAddRawMaterial} />

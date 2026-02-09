@@ -18,7 +18,7 @@ export default function Navbar() {
                 `${isActive ? activeLink : inactiveLink} px-3 py-2 rounded-md text-sm font-medium`
               }
             >
-              Produtos
+              Products
             </NavLink>
             <NavLink
               to="/raw-materials"
@@ -26,7 +26,7 @@ export default function Navbar() {
                 `${isActive ? activeLink : inactiveLink} px-3 py-2 rounded-md text-sm font-medium`
               }
             >
-              Matérias-Primas
+              Raw Materials
             </NavLink>
             <NavLink
               to="/productions"
@@ -34,7 +34,7 @@ export default function Navbar() {
                 `${isActive ? activeLink : inactiveLink} px-3 py-2 rounded-md text-sm font-medium`
               }
             >
-              Sugestões de Produção
+              Production Suggestions
             </NavLink>
           </div>
         </div>

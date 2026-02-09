@@ -10,7 +10,7 @@ export default function Suggestions() {
 	}, []);
 
 	return (
-		<div className="min-h-screen bg-gray-100 p-4">
+		<div className="min-h-full p-4">
 			<div className="container mx-auto">
 				<div className="flex justify-between items-center mb-8">
 					<h1 className="text-3xl font-bold text-gray-900">Production Suggestions</h1>
@@ -19,13 +19,13 @@ export default function Suggestions() {
 					<table className="min-w-full leading-normal">
 						<thead>
 							<tr>
-								<th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider w-[45%]">
+								<th className="px-5 py-3 border-b-2 border-gray-200 bg-indigo-500 text-left text-xs font-semibold text-gray-100 uppercase tracking-wider w-[40%]">
 									Name
 								</th>
-								<th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider w-[45%]">
+								<th className="px-5 py-3 border-b-2 border-gray-200 bg-indigo-500 text-left text-xs font-semibold text-gray-100 uppercase tracking-wider w-[40%]">
 									Quantity Produced
 								</th>
-								<th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider">
+								<th className="px-5 py-3 border-b-2 border-gray-200 bg-indigo-500 text-left text-xs font-semibold text-gray-100 uppercase tracking-wider">
 									Total Value
 								</th>
 							</tr>

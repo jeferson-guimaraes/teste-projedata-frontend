@@ -42,3 +42,12 @@ export function addRawMaterialToProduct(
     body: JSON.stringify(data),
   });
 }
+
+export function removeRawMaterialFromProduct(
+  productId: number,
+  rawMaterialId: number
+) {
+  return api<Product>(`/products/${productId}/raw-materials/${rawMaterialId}`, {
+    method: 'DELETE',
+  });
+}

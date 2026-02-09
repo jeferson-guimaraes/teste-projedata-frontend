@@ -18,7 +18,7 @@ export default function AddRawMaterialForm({
   return (
     <div className="flex gap-2 mb-4">
       <select
-        className="border p-2 rounded w-full"
+        className="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
         onChange={(e) => setRawMaterialId(Number(e.target.value))}
       >
         <option value="">Select</option>
@@ -34,7 +34,7 @@ export default function AddRawMaterialForm({
         min={1}
         value={quantity}
         onChange={(e) => setQuantity(Number(e.target.value))}
-        className="border p-2 rounded w-24"
+        className="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
       />
 
       <button

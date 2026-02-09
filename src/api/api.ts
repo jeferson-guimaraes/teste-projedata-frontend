@@ -15,9 +15,26 @@ export async function api<T>(
   });
 
   if (!response.ok) {
-    const error = await response.json() as ApiErrorDTO;
-    throw new Error(error.message ?? 'Unexpected error');
+    // Try to parse error as JSON, fallback to text if that fails
+    try {
+      const error = await response.json() as ApiErrorDTO;
+      throw new Error(error.message ?? 'Unexpected error');
+    } catch {
+      const errorText = await response.text();
+      throw new Error(errorText || 'Unexpected error');
+    }
   }
 
-  return response.json() as Promise<T>;
+  // Handle responses with no content (like 204 No Content)
+  if (response.status === 204) {
+    return {} as T;
+  }
+
+  const contentType = response.headers.get('content-type');
+  if (contentType && contentType.includes('application/json')) {
+    return response.json() as Promise<T>;
+  }
+  
+  // For other non-JSON responses, return empty object
+  return {} as T;
 }

@@ -21,6 +21,7 @@ export function RawMaterialForm() {
 			.then(() => {
 				cleanForm();
 				setMessage('Successfully created!')
+				setTypeMessage("success");
 				hiddenMessage();
 			})
 			.catch((error) => {

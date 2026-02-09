@@ -1,6 +1,6 @@
-export interface Production {
-	id: number;
-	name: string;
+export interface ProductionResultDTO {
+	productId: number;
+	productName: string;
 	quantityProduced: number;
 	totalValue: number;
 }

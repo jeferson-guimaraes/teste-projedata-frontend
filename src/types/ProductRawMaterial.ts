@@ -4,7 +4,11 @@ export type ProductRawMaterial = {
   requiredQuantity: number;
 };
 
-export interface LinkRawMaterialRequest {
+export interface ProductRawMaterialRequestDTO {
   rawMaterialId: number;
+  quantity: number;
+}
+
+export interface UpdateProductRawMaterialQuantityRequestDTO {
   quantity: number;
 }

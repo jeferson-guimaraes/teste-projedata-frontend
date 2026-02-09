@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { getSuggestions } from '../../api/suggestion.service';
-import type { Production } from '../../types/Production';
+import type { ProductionResultDTO } from '../../types/Production';
 
 export default function Suggestions() {
-	const [suggestions, setSuggestions] = useState<Production[]>([]);
+	const [suggestions, setSuggestions] = useState<ProductionResultDTO[]>([]);
 
 	useEffect(() => {
 		getSuggestions().then(setSuggestions);
@@ -33,9 +33,9 @@ export default function Suggestions() {
 						<tbody>
 							{suggestions.length > 0 ?
 								suggestions.map((suggestion) => (
-									<tr key={suggestion.id} className="hover:bg-gray-100">
+									<tr key={suggestion.productId} className="hover:bg-gray-100">
 										<td className="px-5 py-5 border-b border-gray-200 bg-white text-sm">
-											<p className="text-gray-900 whitespace-no-wrap">{suggestion.name}</p>
+											<p className="text-gray-900 whitespace-no-wrap">{suggestion.productName}</p>
 										</td>
 										<td className="px-5 py-5 border-b border-gray-200 bg-white text-sm">
 											<p className="text-gray-900 whitespace-no-wrap">{suggestion.quantityProduced}</p>

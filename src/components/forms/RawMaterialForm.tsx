@@ -78,8 +78,8 @@ export function RawMaterialForm() {
 						Register
 					</button>
 					{message && (
-						<div className={`mt-5 px-3 py-2 ${typeMessage === "success" ? "bg-green-500/70 text-green-700" : "bg-red-500 text-red-700"} rounded`}>
-							<p className="text-center">{message}</p>
+						<div className={`mt-5 px-3 py-2 ${typeMessage === "success" ? "bg-green-500/70 text-green-700" : "bg-red-500/70 text-red-700"} rounded`}>
+							<p>{message}</p>
 						</div>
 					)}
 				</div>

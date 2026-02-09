@@ -3,6 +3,7 @@ import { addRawMaterialToProduct, createProduct } from "../../api/product.servic
 import AddRawMaterialForm from "./AddRawMaterialForm";
 import LinkedRawMaterialsList from "./LinkedRawMaterialsList";
 import type { Product } from "../../types/Product";
+import { maskMoney } from "../../utils/masks";
 
 export default function ProductForm() {
   const [name, setName] = useState("");
@@ -78,9 +79,9 @@ export default function ProductForm() {
           <label htmlFor="price" className="block text-sm font-medium text-gray-700">Price</label>
           <input
             placeholder="Price"
-            type="number"
+            type="text"
             value={price}
-            onChange={(e) => setPrice(e.target.value)}
+            onChange={(e) => setPrice(maskMoney(e.target.value))}
             className="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
             required
           />
@@ -92,7 +93,7 @@ export default function ProductForm() {
       </form>
 
       {message && (
-        <div className={`mt-5 px-3 py-2 ${typeMessage === "success" ? "bg-green-500/70 text-green-700" : "bg-red-500 text-red-700"} rounded`}>
+        <div className={`mt-5 px-3 py-2 ${typeMessage === "success" ? "bg-green-500/70 text-green-700" : "bg-red-500/70 text-red-700"} rounded`}>
           <p className="text-center">{message}</p>
         </div>
       )}

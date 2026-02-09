@@ -1,4 +1,5 @@
 import type { Product } from "../types/Product";
+import type { LinkRawMaterialRequest } from "../types/ProductRawMaterial";
 import { api } from "./api";
 
 export function getProducts() {
@@ -27,4 +28,17 @@ export function deleteProduct(id: number) {
     return api<void>(`/products/${id}`, {
         method: 'DELETE'
     });
+}
+
+export function addRawMaterialToProduct(
+  productId: number,
+  data: LinkRawMaterialRequest
+) {
+  return api<Product>(`/products/${productId}/raw-materials`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(data),
+  });
 }
